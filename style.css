@@ -1,0 +1,41 @@
+img {
+    width: 30%;
+    height: 30%;
+    float: right;
+    margin-top: -130px;
+    padding-right: 50px;
+    display: flex;
+}
+
+#book-poster {
+    display: none;
+}
+
+.filme {
+    width: 400px;
+    margin-top: 20px;
+    border: 2px groove;
+    padding: 5px;
+}
+
+#hobMovieId {
+    width: 400px;
+    }
+
+ul {
+    list-style: none;
+    font-weight: bold;
+}
+
+.swap-img {
+    position: relative;
+    display:block;
+    bottom: 170px;
+    left: 660px;
+}
+
+body {
+    width: 900px;
+    height: 600px;
+    margin: auto;
+}
